@@ -1,530 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="./style.css">
-    <title>Software Engineer | Web Developer | Full Stack Developer </title>
+    <title>Sumanth Dandenahalli Ramanna | Software Engineer</title>
+    <style>
+        body, table { font-family: Consolas, monospace; }
+    </style>
 </head>
+<body id="top" bgcolor="#000080" text="#000000" link="#0000EE" vlink="#551A8B" alink="#FF0000">
+    <center>
+        <table width="760" cellpadding="12" cellspacing="0" border="0" bgcolor="#FFFFFF">
+            <tr>
+                <td bgcolor="#A9CEE5">
+                    <center>
+                        <font size="6"><b>Sumanth Dandenahalli Ramanna</b></font><br>
+                        <font size="4">Software Engineer</font>
+                    </center>
+                </td>
+            </tr>
+            <tr>
+                <td bgcolor="#F7E8A4">
+                    <center>
+                        <b>[ <a href="#about">About</a> | <a href="#skills">Skills</a> | <a href="#experience">Experience</a> | <a href="#education">Education</a> | <a href="#projects">Projects</a> | <a href="#connect">Connect</a> ]</b>
+                    </center>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <center>
+                        <font color="#FF0000"><b>Welcome to my corner of the World Wide Web!</b></font><br>
+                        <small>This page is intentionally simple: no JavaScript, no frameworks, and no fancy classes.</small>
+                    </center>
+                    <hr>
 
-<body class="bg-gradient-to-br from-gray-900 to-gray-800 text-white">
-    <div id="three-container" class="fixed top-0 left-0 w-full h-full -z-10"></div>
-    
-    <script src="action.js"></script>
-    <script src="three-scene.js"></script>
+                    <a id="about"></a>
+                    <table width="100%" border="1" cellpadding="10" cellspacing="0">
+                        <tr bgcolor="#D9EEFA"><td><font size="5"><b>About Me</b></font></td></tr>
+                        <tr>
+                            <td>
+                                <img src="assets/about-jpg.JPG" alt="Portrait of Sumanth Dandenahalli Ramanna" width="180" height="180" align="right" hspace="12" vspace="4">
+                                <p>I am an automation engineer and volunteer web developer with a background in software development and IT support. I enjoy building, testing, and improving applications.</p>
+                                <p>I studied computer science at Northern Arizona University. Outside of work, I enjoy badminton and music.</p>
+                            </td>
+                        </tr>
+                    </table>
+                    <br>
 
-    <!-- Navigation Bar -->
-    <nav class="fixed w-full z-50 transition-all duration-300 nav-bar-color-grading backdrop-blur-md bg-opacity-50">
-        <div class="container mx-auto px-4">
-            <div class="flex justify-between items-center h-20">
-                <!-- Logo -->
-                <a href="#" class="text-xl md:text-2xl font-bold text-white hover:text-gray-200 transition-colors flex items-center">
-                    <span class="name-animation bg-gradient-to-r from-blue-500 to-pink-500 text-transparent bg-clip-text">
-                        <span class="name-letter">S</span>
-                        <span class="name-letter">U</span>
-                        <span class="name-letter">M</span>
-                        <span class="name-letter">A</span>
-                        <span class="name-letter">N</span>
-                        <span class="name-letter">T</span>
-                        <span class="name-letter">H</span>
-                        <span class="name-letter">&nbsp;</span>
-                        <span class="whitespace-nowrap">
-                        <span class="name-letter">D</span>
-                        <span class="name-letter">A</span>
-                        <span class="name-letter">N</span>
-                        <span class="name-letter">D</span>
-                        <span class="name-letter">E</span>
-                        <span class="name-letter">N</span>
-                        <span class="name-letter">A</span>
-                        <span class="name-letter">H</span>
-                        <span class="name-letter">A</span>
-                        <span class="name-letter">L</span>
-                        <span class="name-letter">L</span>
-                        <span class="name-letter">I</span>
-                        <span class="name-letter">&nbsp;</span>
-                        </span>
-                        <br>
-                        <span class="whitespace-nowrap">
-                        <span class="name-letter">R</span>
-                        <span class="name-letter">A</span>
-                        <span class="name-letter">M</span>
-                        <span class="name-letter">A</span>
-                        <span class="name-letter">N</span>
-                        <span class="name-letter">N</span>
-                        <span class="name-letter">A</span>
-                        </span>
-                    </span>
-                </a>
+                    <a id="skills"></a>
+                    <table width="100%" border="1" cellpadding="10" cellspacing="0">
+                        <tr bgcolor="#D9EEFA"><td colspan="2"><font size="5"><b>Skills</b></font></td></tr>
+                        <tr>
+                            <td width="50%" valign="top">
+                                <b>Languages</b>
+                                <ul>
+                                    <li>C#, C++, Core Java, JavaScript, C, Python, shell scripting</li>
+                                </ul>
+                                <b>Frameworks</b>
+                                <ul>
+                                    <li>.NET Core, ASP.NET, Entity Framework, Angular, Kendo UI</li>
+                                </ul>
+                            </td>
+                            <td valign="top">
+                                <b>Data &amp; Tools</b>
+                                <ul>
+                                    <li>SQL Server, MySQL, PostgreSQL, Cassandra, stored procedures, complex SQL queries</li>
+                                    <li>Git, GitHub, Azure DevOps, Visual Studio, VS Code, IntelliJ IDEA, DataGrip, Jira, Trello</li>
+                                    <li>Linux, Hydra, Kibana</li>
+                                    <li>GitHub Copilot, Codex, and Microsoft 365 Copilot for assisted coding and daily tasks</li>
+                                </ul>
+                                <b>Support &amp; Collaboration</b>
+                                <ul>
+                                    <li>Hardware troubleshooting, software installation, system configuration, network setup, Agile collaboration</li>
+                                    <li>Root cause analysis (RCA), log analysis</li>
+                                </ul>
+                                <b>Testing</b>
+                                <ul>
+                                    <li>Test case creation, functional and regression testing, system integration testing (SIT), learning Cucumber</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </table>
+                    <br>
 
-                <!-- Desktop Navigation -->
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="#about" class="nav-link text-white hover:text-gray-200 transition-colors relative group">
-                        About
-                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-pink-500 transition-all duration-300 group-hover:w-full"></span>
-                    </a>
-                    <a href="#education" class="nav-link text-white hover:text-gray-200 transition-colors relative group">
-                        Education
-                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-pink-500 transition-all duration-300 group-hover:w-full"></span>
-                    </a>
-                    <a href="#skills" class="nav-link text-white hover:text-gray-200 transition-colors relative group">
-                        Skills
-                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-pink-500 transition-all duration-300 group-hover:w-full"></span>
-                    </a>
-                    <a href="#experience" class="nav-link text-white hover:text-gray-200 transition-colors relative group">
-                        Experience
-                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-pink-500 transition-all duration-300 group-hover:w-full"></span>
-                    </a>
-                    <a href="#connect" class="nav-link text-white hover:text-gray-200 transition-colors relative group">
-                        Connect
-                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-pink-500 transition-all duration-300 group-hover:w-full"></span>
-                    </a>
-                    <a href="https://drive.google.com/file/d/1Kz_GLzBWaVeCt6YT2W3oWaNgoTK5_pr7/view?usp=sharing" download class="px-6 py-2 bg-gradient-to-r from-blue-600 to-blue-400 text-white rounded-full shadow-md hover:from-blue-700 hover:to-blue-500 hover:shadow-lg transition-all">
-                        Resume
-                    </a>
-                </div>
+                    <a id="experience"></a>
+                    <table width="100%" border="1" cellpadding="10" cellspacing="0">
+                        <tr bgcolor="#D9EEFA"><td><font size="5"><b>Experience</b></font></td></tr>
+                        <tr><td>
+                            <b>Automation Engineer — ASCII Group, LLC</b><br>
+                            <i>April 2026 – Present | Phoenix, USA</i>
+                            <ul>
+                                <li>Test web applications, execute test cases, validate functionality, and report defects through functional and regression testing.</li>
+                                <li>Automate repetitive tasks with shell scripts and work with Cucumber for test automation.</li>
+                                <li>Prepare test environments and data, validate application behavior using Cassandra and PostgreSQL, and generate reports.</li>
+                                <li>Analyze logs, investigate deployment issues, and perform root cause analysis using tools including Hydra and Kibana.</li>
+                                <li>Collaborate with the project team on test reviews, code reviews, and technical feedback.</li>
+                            </ul>
+                            <b>Web Developer (Volunteer) — 2LIV4.org</b><br>
+                            <i>April 2026 – Present | Online</i>
+                            <ul>
+                                <li>Develop a full-stack web application using Angular, ASP.NET Core, Entity Framework Core, and PostgreSQL.</li>
+                                <li>Build REST APIs and frontend components, including JWT authentication and role-based access control.</li>
+                                <li>Work on scholarship scoring and reporting, including Excel exports and background processing for reports and email notifications.</li>
+                                <li>Deploy and maintain the application on an Azure Linux virtual machine using Ubuntu and Nginx.</li>
+                            </ul>
+                            <b>Software Engineer — Acelucid Technologies Private Limited</b><br>
+                            <i>September 2022 – July 2024 | Bangalore, India</i>
+                            <ul>
+                                <li>Developed and maintained Web APIs, resolved defects, and added product features.</li>
+                                <li>Optimized database queries with LINQ and Entity Framework.</li>
+                                <li>Connected backend APIs with Angular applications and improved API performance by up to 50%.</li>
+                            </ul>
+                            <b>Intern Application Support Engineer — OneTrust Private Limited</b><br>
+                            <i>March 2022 – June 2022 | Bangalore, India</i>
+                            <ul>
+                                <li>Triaged, diagnosed, and resolved enterprise software support tickets.</li>
+                            </ul>
+                            <b>IT Support Engineer — Fortune Systems</b><br>
+                            <i>March 2019 – February 2022 | Tumkur, India</i>
+                            <ul>
+                                <li>Diagnosed hardware issues, upgraded components, and installed and configured software.</li>
+                            </ul>
+                        </td></tr>
+                    </table>
+                    <br>
 
-                <!-- Mobile Menu Button -->
-                <button class="md:hidden text-white focus:outline-none" id="mobileMenuButton">
-                    <div class="w-6 h-6 flex flex-col justify-between">
-                        <span class="w-full h-0.5 bg-white transition-all duration-300"></span>
-                        <span class="w-full h-0.5 bg-white transition-all duration-300"></span>
-                        <span class="w-full h-0.5 bg-white transition-all duration-300"></span>
-                    </div>
-                </button>
-            </div>
+                    <a id="education"></a>
+                    <table width="100%" border="1" cellpadding="10" cellspacing="0">
+                        <tr bgcolor="#D9EEFA"><td><font size="5"><b>Education</b></font></td></tr>
+                        <tr><td>
+                            <b>Master of Science in Computer Science</b><br>
+                            Northern Arizona University — December 2025
+                        </td></tr>
+                    </table>
+                    <br>
 
-            <!-- Mobile Menu -->
-            <div class="md:hidden hidden" id="mobileMenu">
-                <div class="flex flex-col space-y-4 py-4">
-                    <a href="#about" class="text-white hover:text-gray-200 transition-colors py-2 px-4 rounded-lg hover:bg-white/10">
-                        <i class="fas fa-user mr-2"></i>About
-                    </a>
-                    <a href="#education" class="text-white hover:text-gray-200 transition-colors py-2 px-4 rounded-lg hover:bg-white/10">
-                        <i class="fas fa-graduation-cap mr-2"></i>Education
-                    </a>
-                    <a href="#skills" class="text-white hover:text-gray-200 transition-colors py-2 px-4 rounded-lg hover:bg-white/10">
-                        <i class="fas fa-code mr-2"></i>Skills
-                    </a>
-                    <a href="#experience" class="text-white hover:text-gray-200 transition-colors py-2 px-4 rounded-lg hover:bg-white/10">
-                        <i class="fas fa-briefcase mr-2"></i>Experience
-                    </a>
-                    <a href="#connect" class="text-white hover:text-gray-200 transition-colors py-2 px-4 rounded-lg hover:bg-white/10">
-                        <i class="fas fa-envelope mr-2"></i>Connect
-                    </a>
-                    <a href="https://drive.google.com/file/d/1Kz_GLzBWaVeCt6YT2W3oWaNgoTK5_pr7/view?usp=sharing" download class="mt-4 px-6 py-2 bg-gradient-to-r from-blue-600 to-blue-400 text-white rounded-full shadow-md hover:from-blue-700 hover:to-blue-500 hover:shadow-lg transition-all">
-                        <i class="fas fa-download mr-2"></i>Download Resume
-    </a>
-                </div>
-            </div>
-        </div>
-    </nav>
+                    <a id="projects"></a>
+                    <table width="100%" border="1" cellpadding="10" cellspacing="0">
+                        <tr bgcolor="#D9EEFA"><td><font size="5"><b>Projects &amp; Interests</b></font></td></tr>
+                        <tr><td>
+                            <ul>
+                                <li>Built a full-fledged student information system.</li>
+                                <li>Designed a custom cryptographic hashing algorithm.</li>
+                                <li>Interested in distributed systems, API design, and database design.</li>
+                            </ul>
+                        </td></tr>
+                    </table>
+                    <br>
 
-    <main class="pt-20">
-        <!-- About Section -->
-        <section id="about" class="container mx-auto px-4 py-20">
-            <div class="max-w-4xl mx-auto bg-white bg-opacity-10 backdrop-blur-md rounded-xl p-8 shadow-xl">
-                <h2 class="text-3xl font-bold text-center mb-8 text-gradient">About Me</h2>
-                <div class="flex flex-col md:flex-row gap-8 items-center">
-                    <div class="w-full md:w-1/3">
-                        <img src="assets/about-jpg.JPG" alt="Profile Image" class="rounded-full w-64 h-64 object-cover mx-auto shadow-lg hover:shadow-xl transition-shadow">
-                    </div>
-                    <div class="w-full md:w-2/3">
-                        <p class="text-lg leading-relaxed mb-4">
-                            Building, developing, and bringing technological ideas to life has been my driving force for the past two years.
-                            I have explored building scalable systems and mastered the tools necessary to work with .Net Core, Angular, EF Core, 
-                            and SQL Servers. In turn, I have shaped systems into a seamless digital experience. As a master's student at Northern 
-                            Arizona University, my focus is on Computer Science. My hub is ever expanding as I delve into
-                            distributed systems, cryptography, and database design.
-                        </p>
-                        <button class="mt-4 px-6 py-2 bg-gradient-to-r from-blue-600 to-blue-500 rounded-full text-white hover:from-pink-500 hover:to-blue-600 transition-all" id="readMoreBtn">
-                            Read More
-                        </button>                        
-                        <div id="aboutMore" class="hidden mt-4">
-                            <p class="text-lg leading-relaxed mb-4">
-                                As a Software Engineer at Acelucid Technologies Private Limited, I
-                                transformed challenges into impactful solutions and delivered robust applications with precision. My
-                                academic journey is equally dynamic—I developed a full-fledged student information system and designed a 
-                                custom cryptographic hashing algorithm. Each project sharpened my ability to merge creativity with technical expertise.
-                            </p>
-                            <p class="text-lg leading-relaxed mb-4">
-                                From troubleshooting IT systems as a support engineer to writing efficient stored procedures, I've
-                                always embraced opportunities to solve problems and make an impact. 
-                                Beyond the screen, I recharge my energy through badminton and music, finding balance and clarity.
-                            </p>
-                            <p class="text-lg leading-relaxed">
-                                I am here to innovate, connect, and collaborate. Whether it is through cutting-edge APIs or
-                                visionary database designs, I aim to push boundaries and shape a smart, tech-driven future. Let
-                                us build something extraordinary!
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education Section -->
-        <section id="education" class="container mx-auto px-4 py-20">
-            <div class="max-w-4xl mx-auto bg-white bg-opacity-10 backdrop-blur-md rounded-xl p-8 shadow-xl">
-                <h2 class="text-3xl font-bold text-center mb-8 text-gradient">Education</h2>
-                <div class="space-y-6">
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold">Master of Science in Computer Science (MS CS)</h3>
-                        <p class="text-gray-300">Northern Arizona University</p>
-                        <p class="text-gray-400">Expected Dec 2025</p>
-                    </div>
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold">Master of Computer Applications (MCA)</h3>
-                        <p class="text-gray-300">Siddaganga Institute of Technology</p>
-                        <p class="text-gray-400">Aug 2022</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="container mx-auto px-4 py-20">
-            <div class="max-w-4xl mx-auto bg-white bg-opacity-10 backdrop-blur-md rounded-xl p-8 shadow-xl">
-                <h2 class="text-3xl font-bold text-center mb-8 text-gradient">Skills</h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- Programming Languages -->
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold mb-4"><i class="fas fa-code mr-2"></i>Programming Languages</h3>
-                        <ul class="space-y-2">
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>C#</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>C++</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Core Java</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>JavaScript</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>C</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Python</li>
-                        </ul>
-                    </div>
-
-                    <!-- Frameworks & Libraries -->
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold mb-4"><i class="fas fa-laptop-code mr-2"></i>Frameworks & Libraries</h3>
-                        <ul class="space-y-2">
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>.NET Core</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>ASP.NET</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Entity Framework</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Angular</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Kendo UI</li>
-                        </ul>
-                    </div>
-
-                    <!-- Databases & SQL -->
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold mb-4"><i class="fas fa-database mr-2"></i>Databases & SQL</h3>
-                        <ul class="space-y-2">
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>MS-SQL</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>MySQL</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>PostgreSQL</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>SQL Server Management Studio</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Writing Stored Procedures</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Complex SQL Queries</li>
-                        </ul>
-                    </div>
-
-                    <!-- Tools & Development Environments -->
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold mb-4"><i class="fas fa-tools mr-2"></i>Tools & Development Environments</h3>
-                        <ul class="space-y-2">
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Visual Studio</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>VS Code</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>GitHub</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Azure DevOps</li>
-                        </ul>
-                    </div>
-
-                    <!-- IT Support Skills -->
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold mb-4"><i class="fas fa-cogs mr-2"></i>IT Support & Systems Administration</h3>
-                        <ul class="space-y-2">
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Hardware Troubleshooting</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Software Installation</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>System Configuration</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Network Setup</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>IT Infrastructure Support</li>
-                        </ul>
-                    </div>
-
-                    <!-- Project Management & Collaboration -->
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold mb-4"><i class="fas fa-project-diagram mr-2"></i>Project Management & Collaboration</h3>
-                        <ul class="space-y-2">
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Trello</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Jira</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Agile Methodologies</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Cross-Functional Team Collaboration</li>
-                        </ul>
-                    </div>
-
-                    <!-- Other Technologies & Tools -->
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold mb-4"><i class="fas fa-laptop mr-2"></i>Other Technologies & Tools</h3>
-                        <ul class="space-y-2">
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>Git</li>
-                            <li class="flex items-center"><i class="fas fa-check-circle text-blue-500 mr-2"></i>MS Office Suite</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Experience Section -->
-        <section id="experience" class="container mx-auto px-4 py-20">
-            <div class="max-w-4xl mx-auto bg-white bg-opacity-10 backdrop-blur-md rounded-xl p-8 shadow-xl">
-                <h2 class="text-3xl font-bold text-center mb-8 text-gradient">Experience</h2>
-                <div class="space-y-6">
-                    <!-- Software Engineer -->
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold">Software Engineer</h3>
-                        <p class="text-gray-300">Acelucid Technologies Private Limited</p>
-                        <p class="text-gray-400">Sep 2022 - July 2024</p>
-                        <ul class="mt-4 space-y-2">
-                            <li class="flex items-start"><i class="fas fa-check-circle text-blue-500 mr-2 mt-1"></i>Developed and maintained Web APIs, enhancing features and resolving bugs.</li>
-                            <li class="flex items-start"><i class="fas fa-check-circle text-blue-500 mr-2 mt-1"></i>Optimized database queries by leveraging LINQ and Entity Framework.</li>
-                            <li class="flex items-start"><i class="fas fa-check-circle text-blue-500 mr-2 mt-1"></i>Integrated backend APIs with Angular front-end applications for seamless user experiences.</li>
-                            <li class="flex items-start"><i class="fas fa-check-circle text-blue-500 mr-2 mt-1"></i>Enhanced API performance by up to 50%, ensuring faster response times.</li>
-                        </ul>
-                    </div>
-
-                    <!-- Intern Application Support Engineer -->
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold">Intern Application Support Engineer</h3>
-                        <p class="text-gray-300">Onetrust Private Limited</p>
-                        <p class="text-gray-400">Mar 2022 - June 2022</p>
-                        <ul class="mt-4 space-y-2">
-                            <li class="flex items-start"><i class="fas fa-check-circle text-blue-500 mr-2 mt-1"></i>Provided expert-level technical support for enterprise software applications.</li>
-                            <li class="flex items-start"><i class="fas fa-check-circle text-blue-500 mr-2 mt-1"></i>Efficiently triaged, diagnosed, and resolved incoming support tickets, ensuring minimal downtime.</li>
-                        </ul>
-                    </div>
-
-                    <!-- IT Support Engineer -->
-                    <div class="bg-white bg-opacity-5 p-6 rounded-lg hover:bg-opacity-10 transition-all">
-                        <h3 class="text-xl font-semibold">IT Support Engineer</h3>
-                        <p class="text-gray-300">Fortune Systems</p>
-                        <p class="text-gray-400">Mar 2019 - Feb 2022</p>
-                        <ul class="mt-4 space-y-2">
-                            <li class="flex items-start"><i class="fas fa-check-circle text-blue-500 mr-2 mt-1"></i>Diagnosed and resolved hardware issues, ensuring optimal system performance.</li>
-                            <li class="flex items-start"><i class="fas fa-check-circle text-blue-500 mr-2 mt-1"></i>Upgraded faulty components, including RAM and hard drives, to enhance system reliability.</li>
-                            <li class="flex items-start"><i class="fas fa-check-circle text-blue-500 mr-2 mt-1"></i>Installed and configured essential software applications for end-users and departments.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Connect Section -->
-        <section id="connect" class="container mx-auto px-4 py-20">
-            <div class="max-w-4xl mx-auto bg-opacity-10 backdrop-blur-md rounded-xl p-8 shadow-xl">
-                <h2 class="text-3xl font-bold text-center mb-8 text-gradient">Connect</h2>
-                <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
-                    <a href="mailto:sumanthdr@yahoo.com" class="flex items-center text-white hover:text-gray-200 transition-colors">
-                        <i class="fas fa-envelope text-black text-2xl mr-2"></i>
-                        <span>sumanthdr@yahoo.com</span>
-                    </a>                    
-                    <a href="https://github.com/sumanthdr" target="_blank" class="flex items-center text-white hover:text-gray-200 transition-colors">
-                        <i class="fab fa-github text-black text-2xl mr-2"></i>
-                        <span>github.com/sumanthdr</span>
-                    </a>                    
-                    <a href="https://www.linkedin.com/in/sumanthdr/" target="_blank" class="flex items-center text-white hover:text-gray-200 transition-colors">
-                        <i class="fab fa-linkedin text-black text-2xl mr-2"></i>
-                        <span>linkedin.com/in/sumanthdr</span>
-                    </a>
-                    
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="bg-gray-900 py-8">
-        <div class="container mx-auto px-4 text-center">
-            <p class="text-white">&copy; 2025 Sumanth Dandenahalli Ramanna. All rights reserved.</p>
-        </div>
-    </footer>
-    
-
-    <button id="backToTopBtn" class="fixed bottom-8 right-8 bg-gradient-to-r from-blue-600 to-pink-500 text-white px-6 py-3 rounded-full shadow-lg hover:shadow-xl transition-all">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <script>
-        // Mobile menu toggle with animation
-        const mobileMenuButton = document.getElementById('mobileMenuButton');
-        const mobileMenu = document.getElementById('mobileMenu');
-        const menuSpans = mobileMenuButton.querySelectorAll('span');
-
-        mobileMenuButton.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-            // Animate hamburger to X
-            menuSpans[0].classList.toggle('rotate-45');
-            menuSpans[0].classList.toggle('translate-y-2.5');
-            menuSpans[1].classList.toggle('opacity-0');
-            menuSpans[2].classList.toggle('-rotate-45');
-            menuSpans[2].classList.toggle('-translate-y-2.5');
-        });
-
-        // Navbar scroll effect
-        const mainNav = document.getElementById('mainNav');
-        let lastScroll = 0;
-
-        window.addEventListener('scroll', () => {
-            const currentScroll = window.pageYOffset;
-            
-            if (currentScroll <= 0) {
-                mainNav.classList.remove('bg-gray-900/80', 'backdrop-blur-md');
-                mainNav.classList.add('bg-transparent');
-            } else {
-                mainNav.classList.remove('bg-transparent');
-                mainNav.classList.add('bg-gray-900/80', 'backdrop-blur-md');
-            }
-
-            if (currentScroll > lastScroll && currentScroll > 100) {
-                mainNav.style.transform = 'translateY(-100%)';
-            } else {
-                mainNav.style.transform = 'translateY(0)';
-            }
-
-            lastScroll = currentScroll;
-        });
-
-        // Active link highlighting
-        const navLinks = document.querySelectorAll('.nav-link');
-        
-        function setActiveLink() {
-            const sections = document.querySelectorAll('section');
-            const scrollPosition = window.scrollY;
-
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop - 100;
-                const sectionHeight = section.offsetHeight;
-                const sectionId = section.getAttribute('id');
-
-                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
-                    navLinks.forEach(link => {
-                        link.classList.remove('text-blue-400');
-                        if (link.getAttribute('href') === `#${sectionId}`) {
-                            link.classList.add('text-blue-400');
-                        }
-                    });
-                }
-            });
-        }
-
-        window.addEventListener('scroll', setActiveLink);
-        setActiveLink(); // Initial call
-
-        // Read more button functionality
-        const readMoreBtn = document.getElementById('readMoreBtn');
-        const aboutMore = document.getElementById('aboutMore');
-        
-        readMoreBtn.addEventListener('click', () => {
-            aboutMore.classList.toggle('hidden');
-        });
-
-        // Back to top button functionality
-        const backToTopBtn = document.getElementById('backToTopBtn');
-        
-        window.onscroll = function() {
-            if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
-                backToTopBtn.style.display = "block";
-            } else {
-                backToTopBtn.style.display = "none";
-            }
-        };
-
-        backToTopBtn.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
-        // GSAP Name Animation
-        gsap.registerPlugin(ScrollTrigger);
-
-        // Split text animation
-        const nameLetters = document.querySelectorAll('.name-letter');
-        
-        // Initial state
-        gsap.set(nameLetters, {
-            opacity: 0,
-            y: 20,
-            rotateX: -90
-        });
-
-        // Create the animation
-        const nameTimeline = gsap.timeline({
-            repeat: -1,
-            repeatDelay: 2
-        });
-
-        nameTimeline
-            .to(nameLetters, {
-                opacity: 1,
-                y: 0,
-                rotateX: 0,
-                duration: 0.5,
-                stagger: 0.1,
-                ease: "back.out(1.7)"
-            })
-            .to(nameLetters, {
-                scale: 1.1,
-                duration: 0.2,
-                stagger: 0.05,
-                ease: "power2.inOut"
-            })
-            .to(nameLetters, {
-                scale: 1,
-                duration: 0.2,
-                stagger: 0.05,
-                ease: "power2.inOut"
-            })
-            .to(nameLetters, {
-                opacity: 0,
-                y: -20,
-                rotateX: 90,
-                duration: 0.5,
-                stagger: 0.05,
-                ease: "back.in(1.7)"
-            });
-
-        // Add hover effect
-        const nameContainer = document.querySelector('.name-animation');
-        
-        nameContainer.addEventListener('mouseenter', () => {
-            gsap.to(nameLetters, {
-                scale: 1.2,
-                duration: 0.3,
-                stagger: 0.05,
-                ease: "elastic.out(1, 0.3)"
-            });
-        });
-
-        nameContainer.addEventListener('mouseleave', () => {
-            gsap.to(nameLetters, {
-                scale: 1,
-                duration: 0.3,
-                stagger: 0.05,
-                ease: "elastic.out(1, 0.3)"
-            });
-        });
-
-        // Add scroll-based animation
-        ScrollTrigger.create({
-            trigger: ".name-animation",
-            start: "top center",
-            onEnter: () => {
-                nameTimeline.play();
-            },
-            onLeaveBack: () => {
-                nameTimeline.pause();
-            }
-        });
-    </script>
+                    <a id="connect"></a>
+                    <table width="100%" border="1" cellpadding="10" cellspacing="0">
+                        <tr bgcolor="#D9EEFA"><td><font size="5"><b>Connect</b></font></td></tr>
+                        <tr><td>
+                            Email: <a href="mailto:sumanthdr@yahoo.com">sumanthdr@yahoo.com</a><br>
+                            GitHub: <a href="https://github.com/sumanthdr">github.com/sumanthdr</a><br>
+                            LinkedIn: <a href="https://www.linkedin.com/in/sumanthdr/">linkedin.com/in/sumanthdr</a>
+                        </td></tr>
+                    </table>
+                    <hr>
+                    <center>
+                        <small>© 2026 Sumanth Dandenahalli Ramanna. Made with plain HTML.</small><br>
+                        <small><a href="#top">Back to top</a></small>
+                    </center>
+                </td>
+            </tr>
+        </table>
+    </center>
 </body>
-
 </html>
